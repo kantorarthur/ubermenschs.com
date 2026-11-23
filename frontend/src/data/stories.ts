@@ -43,7 +43,10 @@ export const STORIES: Story[] = [
     summary:
       'Zarathustra in the market place, the soul and the body as two brothers, and the sea that can take in a polluted stream.',
     minutesToRead: 6,
-    epigraph: { pending: 'The quote about the sound of our steps will be added here, with a short note on what it means.' },
+    epigraph: { text: 'The fall of our footsteps ringeth too hollow through their streets.', cite: 'Nietzsche, Thus Spoke Zarathustra, Prologue 2' },
+    intro: [
+      'The closer you come to the Übermensch, the more people will hate you. That was also Zarathustra’s fatal mistake: he left his cave and went among men.',
+    ],
     sections: [
       {
         heading: 'Zarathustra comes down to the town',
